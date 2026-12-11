@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797023995396,
+  "timestamp": 1797025703481,
   "index": "/study-hub-demo/index.html",
   "assetGroups": [
     {
@@ -33,7 +33,7 @@
         "/study-hub-demo/chunk-ZYJTNZ5F.js",
         "/study-hub-demo/favicon.ico",
         "/study-hub-demo/index.html",
-        "/study-hub-demo/main-Z45MYEJ4.js",
+        "/study-hub-demo/main-PWUCC2DZ.js",
         "/study-hub-demo/manifest.webmanifest",
         "/study-hub-demo/polyfills-5CFQRCPP.js",
         "/study-hub-demo/styles-3GG55O3F.css"
@@ -233,8 +233,8 @@
     "/study-hub-demo/images/ui/ui-trophy.webp": "6aa7cb0eb87407a8799170e59062ac4be78fad08",
     "/study-hub-demo/images/ui/ui-tryagain.webp": "dac97cf27746852b636acd3ceb1e6035610ca5e5",
     "/study-hub-demo/images/ui/ui-welcome.webp": "e02f535c9fb8c429da962849d40f1424e1c9c64e",
-    "/study-hub-demo/index.html": "3f912490e6f664f9b469628606ca48e954d1ecb4",
-    "/study-hub-demo/main-Z45MYEJ4.js": "701512567e4a72d0b95ef9989a5630e0399c05e7",
+    "/study-hub-demo/index.html": "75cb4890d1b7f0fe130d8c28f414030e00be68c5",
+    "/study-hub-demo/main-PWUCC2DZ.js": "e96a4256238c2f78d809755f2bc7a2938a1a5377",
     "/study-hub-demo/manifest.webmanifest": "722e79676dbeb199d01091d03e4e684f20edc2a9",
     "/study-hub-demo/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
     "/study-hub-demo/styles-3GG55O3F.css": "91f70b9d953e2ec0bbce9d6eac4a9a728c9d75d9"
