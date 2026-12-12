@@ -1,0 +1,1 @@
+function n(r){let t=r.match(/\bGrade (\d)\b(?!\s*[–-]\s*\d)/);if(!t||/\bGrades\b/.test(r))return null;let e=Number(t[1]);return e>=1&&e<6?r.replace(t[0],`Grade ${e+1}`):null}var s=r=>Math.min(6,r+1);export{n as a,s as b};
