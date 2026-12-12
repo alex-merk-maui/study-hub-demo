@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797039148248,
+  "timestamp": 1797039696872,
   "index": "/study-hub-demo/index.html",
   "assetGroups": [
     {
@@ -34,7 +34,7 @@
         "/study-hub-demo/chunk-ZM2SOJA6.js",
         "/study-hub-demo/favicon.ico",
         "/study-hub-demo/index.html",
-        "/study-hub-demo/main-CT6LVWZL.js",
+        "/study-hub-demo/main-AZV34ELW.js",
         "/study-hub-demo/manifest.webmanifest",
         "/study-hub-demo/polyfills-5CFQRCPP.js",
         "/study-hub-demo/styles-3GG55O3F.css"
@@ -141,6 +141,7 @@
         "/study-hub-demo/images/scenes/k2-sunflower.webp",
         "/study-hub-demo/images/scenes/k3-apple-trays.webp",
         "/study-hub-demo/images/scenes/k3-castle-perimeter.webp",
+        "/study-hub-demo/images/scenes/k3-classic-tales.webp",
         "/study-hub-demo/images/scenes/k3-colonial.webp",
         "/study-hub-demo/images/scenes/k3-ecology.webp",
         "/study-hub-demo/images/scenes/k3-explorers.webp",
@@ -363,6 +364,7 @@
     "/study-hub-demo/images/scenes/k2-sunflower.webp": "5dbeae9eb786b2a1a4f804d1dca2caf3611ea8df",
     "/study-hub-demo/images/scenes/k3-apple-trays.webp": "11f64c9751d7f823d0819fda8033817e25909f1c",
     "/study-hub-demo/images/scenes/k3-castle-perimeter.webp": "6d01df8b88e1da39b8a9e1bb11d7a5a8abaf171a",
+    "/study-hub-demo/images/scenes/k3-classic-tales.webp": "a240b7e3e1026ba5fe4a52edb3b7dbcbb7c4d7c2",
     "/study-hub-demo/images/scenes/k3-colonial.webp": "dda87bbbd0d075bcd8ca20a405b98f0f5c3295ba",
     "/study-hub-demo/images/scenes/k3-ecology.webp": "f9d481cbf50b2107f0f4c9e4d37d768413a597a9",
     "/study-hub-demo/images/scenes/k3-explorers.webp": "0980c5082dead176a43dbc71fd311b3f8f9b48eb",
@@ -465,8 +467,8 @@
     "/study-hub-demo/images/ui/ui-trophy.webp": "6aa7cb0eb87407a8799170e59062ac4be78fad08",
     "/study-hub-demo/images/ui/ui-tryagain.webp": "dac97cf27746852b636acd3ceb1e6035610ca5e5",
     "/study-hub-demo/images/ui/ui-welcome.webp": "e02f535c9fb8c429da962849d40f1424e1c9c64e",
-    "/study-hub-demo/index.html": "90af1d5eafd2cfbb6531146f6385933792c88cb3",
-    "/study-hub-demo/main-CT6LVWZL.js": "df60116580564487c9af410f73bcc85713e9b99d",
+    "/study-hub-demo/index.html": "6eaefff0831785734f3a9c8568d25e85785c6aba",
+    "/study-hub-demo/main-AZV34ELW.js": "756f0d294522f61181434ade8293ae5c3c0a47ad",
     "/study-hub-demo/manifest.webmanifest": "722e79676dbeb199d01091d03e4e684f20edc2a9",
     "/study-hub-demo/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
     "/study-hub-demo/styles-3GG55O3F.css": "91f70b9d953e2ec0bbce9d6eac4a9a728c9d75d9"
