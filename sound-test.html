@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Проверка звука</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 20px; background: #fff8ec; color: #3a2a1a; }
+  h1 { font-size: 1.4rem; margin: 0 0 8px; }
+  p { margin: 0 0 14px; line-height: 1.4; }
+  button { display: block; width: 100%; max-width: 520px; margin: 0 0 12px; padding: 16px; font-size: 1.15rem; text-align: left;
+    border: 0; border-radius: 14px; background: #f07a2b; color: #fff; }
+  button b { display: inline-block; min-width: 2em; }
+  #info { font-size: .9rem; color: #7a6450; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>Проверка звука для диктанта</h1>
+<p>Нажимайте кнопки по очереди. Каждая говорит слово <b>rain</b>, но по-разному начинает.
+Напишите номер, где слово слышно целиком и без лишних звуков.</p>
+
+<button data-text="rain"><b>1</b> Просто слово</button>
+<button data-text="… rain"><b>2</b> С многоточием перед словом</button>
+<button data-text=", rain"><b>3</b> С запятой перед словом</button>
+<button data-text="— rain"><b>4</b> С тире перед словом</button>
+<button data-text="rain" data-delay="900"><b>5</b> Просто слово, но через секунду</button>
+<button data-text="rain" data-slow="1"><b>6</b> Просто слово, медленно</button>
+
+<p id="info"></p>
+
+<script>
+  const synth = window.speechSynthesis;
+  const info = document.getElementById('info');
+  const JOKE = /\b(albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|princess|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+  const GOOD = ['Samantha', 'Ava', 'Allison', 'Susan', 'Alex', 'Nicky', 'Tom', 'Aaron', 'Google US English', 'Aria', 'Jenny', 'Zira', 'Karen', 'Daniel', 'Moira'];
+  let voice = null;
+  function pick() {
+    const en = synth.getVoices().filter((v) => v.lang.replace('_', '-').startsWith('en') && !JOKE.test(v.name));
+    voice = null;
+    for (const n of GOOD) { voice = en.find((v) => v.name.startsWith(n) || v.name.includes(' ' + n)); if (voice) break; }
+    voice = voice || en.find((v) => v.lang.replace('_', '-') === 'en-US') || en[0] || null;
+    info.textContent = 'Голос: ' + (voice ? voice.name + ' (' + voice.lang + ')' : 'не найден') +
+      '\nАнглийских голосов: ' + en.length + '\n' + navigator.userAgent;
+  }
+  if (!synth) info.textContent = 'Это устройство не умеет говорить вслух.';
+  else {
+    pick();
+    synth.addEventListener('voiceschanged', pick);
+    let unlocked = false;
+    window.addEventListener('pointerdown', () => {
+      if (unlocked) return;
+      unlocked = true;
+      if (!synth.speaking) synth.speak(new SpeechSynthesisUtterance(' '));
+    }, true);
+  }
+  let keep = null;
+  for (const b of document.querySelectorAll('button')) {
+    b.addEventListener('click', () => {
+      const u = new SpeechSynthesisUtterance(b.dataset.text);
+      u.lang = 'en-US';
+      u.rate = b.dataset.slow ? 0.45 : 0.85;
+      if (voice) u.voice = voice;
+      keep = u;
+      if (synth.speaking || synth.pending) synth.cancel();
+      setTimeout(() => { synth.resume(); synth.speak(keep); }, Number(b.dataset.delay || 300));
+    });
+  }
+</script>
+</body>
+</html>
