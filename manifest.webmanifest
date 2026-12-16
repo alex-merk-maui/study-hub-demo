@@ -1,6 +1,6 @@
 {
-  "name": "Study Hub",
-  "short_name": "Study Hub",
+  "name": "AVIORA Learning System",
+  "short_name": "AVIORA",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",
