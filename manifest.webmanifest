@@ -61,7 +61,7 @@
     }
   ],
   "description": "Learning for grades 1–6: math, grammar and reading, made around each student’s interests.",
-  "theme_color": "#f0732a",
-  "background_color": "#fff7ec",
+  "theme_color": "#031d5b",
+  "background_color": "#031d5b",
   "orientation": "any"
 }
