@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex" />
-<title>Проверка звука</title>
+<title>Проверка медленного звука</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 20px; background: #fff8ec; color: #3a2a1a; }
   h1 { font-size: 1.4rem; margin: 0 0 8px; }
@@ -16,16 +16,17 @@
 </style>
 </head>
 <body>
-<h1>Проверка звука для диктанта</h1>
-<p>Нажимайте кнопки по очереди. Каждая говорит слово <b>rain</b>, но по-разному начинает.
-Напишите номер, где слово слышно целиком и без лишних звуков.</p>
+<h1>Проверка медленного слова</h1>
+<p>Теперь проверяем <b>медленное</b> слово. Каждая кнопка говорит <b>rain</b> через секунду после нажатия.
+Сначала нажмите 1 (обычная скорость), потом остальные и сравните. Напишите, какие номера звучат <b>медленнее</b>, чем 1.</p>
 
-<button data-text="rain"><b>1</b> Просто слово</button>
-<button data-text="… rain"><b>2</b> С многоточием перед словом</button>
-<button data-text=", rain"><b>3</b> С запятой перед словом</button>
-<button data-text="— rain"><b>4</b> С тире перед словом</button>
-<button data-text="rain" data-delay="900"><b>5</b> Просто слово, но через секунду</button>
-<button data-text="rain" data-slow="1"><b>6</b> Просто слово, медленно</button>
+<button data-rate="0.85"><b>1</b> Обычная скорость (для сравнения)</button>
+<button data-rate="1.6"><b>2</b> Быстро (проверка, меняет ли iPad скорость вообще)</button>
+<button data-rate="0.45"><b>3</b> Медленно, как сейчас в диктанте</button>
+<button data-rate="0.3"><b>4</b> Ещё медленнее</button>
+<button data-rate="0.15"><b>5</b> Совсем медленно</button>
+<button data-rate="0.45" data-novoice="1"><b>6</b> Медленно, голос по умолчанию</button>
+<button data-rate="0.85" data-stretch="1"><b>7</b> Растянутое слово: «raaain»</button>
 
 <p id="info"></p>
 
@@ -57,13 +58,13 @@
   let keep = null;
   for (const b of document.querySelectorAll('button')) {
     b.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance(b.dataset.text);
+      const u = new SpeechSynthesisUtterance(b.dataset.stretch ? 'raaaain' : 'rain');
       u.lang = 'en-US';
-      u.rate = b.dataset.slow ? 0.45 : 0.85;
-      if (voice) u.voice = voice;
+      u.rate = Number(b.dataset.rate);
+      if (voice && !b.dataset.novoice) u.voice = voice;
       keep = u;
       if (synth.speaking || synth.pending) synth.cancel();
-      setTimeout(() => { synth.resume(); synth.speak(keep); }, Number(b.dataset.delay || 300));
+      setTimeout(() => { synth.resume(); synth.speak(keep); }, 900);
     });
   }
 </script>
