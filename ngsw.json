@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797409345031,
+  "timestamp": 1797485547815,
   "index": "/study-hub-demo/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,6 @@
       "urls": [
         "/study-hub-demo/chunk-2VMXMS7J.js",
         "/study-hub-demo/chunk-3DATJPQJ.js",
-        "/study-hub-demo/chunk-45GMJDH2.js",
         "/study-hub-demo/chunk-4FXHH52R.js",
         "/study-hub-demo/chunk-4RKIBFVF.js",
         "/study-hub-demo/chunk-5G4AC552.js",
@@ -35,6 +34,7 @@
         "/study-hub-demo/chunk-DVFLFDUW.js",
         "/study-hub-demo/chunk-FUI6HISC.js",
         "/study-hub-demo/chunk-GQY2WLUF.js",
+        "/study-hub-demo/chunk-HVPOGLGV.js",
         "/study-hub-demo/chunk-IBDAJV2T.js",
         "/study-hub-demo/chunk-IBFAOF7S.js",
         "/study-hub-demo/chunk-JPJIQUET.js",
@@ -56,7 +56,7 @@
         "/study-hub-demo/chunk-Y75CQXFC.js",
         "/study-hub-demo/favicon.ico",
         "/study-hub-demo/index.html",
-        "/study-hub-demo/main-B4LHBK5Z.js",
+        "/study-hub-demo/main-3Q7BRU6T.js",
         "/study-hub-demo/manifest.webmanifest",
         "/study-hub-demo/polyfills-5CFQRCPP.js",
         "/study-hub-demo/styles-JLZS6W2J.css"
@@ -548,7 +548,6 @@
   "hashTable": {
     "/study-hub-demo/chunk-2VMXMS7J.js": "0d4757e86a4cf693bbbe3dce3ba35dde955dfad4",
     "/study-hub-demo/chunk-3DATJPQJ.js": "8d4ec47caffba1b59bb413f61bc9fbb2307622d0",
-    "/study-hub-demo/chunk-45GMJDH2.js": "7279bd77a7122d9e074adfedac6c466f37c0b246",
     "/study-hub-demo/chunk-4FXHH52R.js": "3013aa473ca08e409fcf3ea096f6078d31f54408",
     "/study-hub-demo/chunk-4RKIBFVF.js": "3859cd154ae30dbbf5b09c8623757797a14e8be8",
     "/study-hub-demo/chunk-5G4AC552.js": "ff8b8ba28e254bde2e9ed02cbe38a4ed252f6a15",
@@ -570,6 +569,7 @@
     "/study-hub-demo/chunk-DVFLFDUW.js": "4545f22597cd9a61dbd6246739c391a579fbc711",
     "/study-hub-demo/chunk-FUI6HISC.js": "1c3303596d7bbf8402401578ef515e81537a6a88",
     "/study-hub-demo/chunk-GQY2WLUF.js": "1b6bb8e3def51e4343a4367187b4c0f86205f724",
+    "/study-hub-demo/chunk-HVPOGLGV.js": "9a7744abbe9d7412f8cc1ed409a698f1104a0d65",
     "/study-hub-demo/chunk-IBDAJV2T.js": "b823a3dc94af0d418a199b68a921e448095b974d",
     "/study-hub-demo/chunk-IBFAOF7S.js": "dec6464a15c68cfa088b973a3b5054862c128494",
     "/study-hub-demo/chunk-JPJIQUET.js": "41aefbf163f3a9bf24a275950a67c4a93e9633ed",
@@ -1033,8 +1033,8 @@
     "/study-hub-demo/images/ui/ui-trophy.webp": "6aa7cb0eb87407a8799170e59062ac4be78fad08",
     "/study-hub-demo/images/ui/ui-tryagain.webp": "dac97cf27746852b636acd3ceb1e6035610ca5e5",
     "/study-hub-demo/images/ui/ui-welcome.webp": "e02f535c9fb8c429da962849d40f1424e1c9c64e",
-    "/study-hub-demo/index.html": "7539719b4156d2a6195c2ce7f681fb5e873d7e5c",
-    "/study-hub-demo/main-B4LHBK5Z.js": "04f327b9af3914051eb66705c62337ee8ebc5ed1",
+    "/study-hub-demo/index.html": "37d8656d2315d372a6a7affa579e8d877b4d1685",
+    "/study-hub-demo/main-3Q7BRU6T.js": "db612b34d4fe26a54382c15f94f04a650c0b8d75",
     "/study-hub-demo/manifest.webmanifest": "14dfb8670b56263101babfdc45b1a1f6810c26b4",
     "/study-hub-demo/media/inter-latin-400-normal-55WT6UWF.woff2": "68f645c6b6ff12e25c54b13d4ed119e631dcbb26",
     "/study-hub-demo/media/inter-latin-400-normal-FR5HOXA4.woff": "49bbcbc0ac6cb1385d93b7843ba01a7ead440c80",
