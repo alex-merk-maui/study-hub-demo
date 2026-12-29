@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798520797230,
+  "timestamp": 1798523373281,
   "index": "/study-hub-demo/index.html",
   "assetGroups": [
     {
@@ -51,8 +51,8 @@
         "/study-hub-demo/chunk-LXELD5HA.js",
         "/study-hub-demo/chunk-LYG4VTSA.js",
         "/study-hub-demo/chunk-NFKKADYH.js",
-        "/study-hub-demo/chunk-NK3CQ5Z6.js",
         "/study-hub-demo/chunk-P3KKF4CP.js",
+        "/study-hub-demo/chunk-P6QW43XN.js",
         "/study-hub-demo/chunk-PCSXIUZ6.js",
         "/study-hub-demo/chunk-Q4IWCYSJ.js",
         "/study-hub-demo/chunk-QR2IORAL.js",
@@ -70,7 +70,7 @@
         "/study-hub-demo/chunk-ZQQU62ON.js",
         "/study-hub-demo/favicon.ico",
         "/study-hub-demo/index.html",
-        "/study-hub-demo/main-YODPFA2U.js",
+        "/study-hub-demo/main-FGAPZAZK.js",
         "/study-hub-demo/manifest.webmanifest",
         "/study-hub-demo/polyfills-5CFQRCPP.js",
         "/study-hub-demo/styles-JBAOZWJR.css"
@@ -605,8 +605,8 @@
     "/study-hub-demo/chunk-LXELD5HA.js": "60ca14be30cf6e23eeebd843fa046c04579f6657",
     "/study-hub-demo/chunk-LYG4VTSA.js": "8b2445fd5a2c8fb1799dad7f3cbb1f96ee677dd7",
     "/study-hub-demo/chunk-NFKKADYH.js": "a7c77135fe7700f6da99103fd506aa63d914ccf6",
-    "/study-hub-demo/chunk-NK3CQ5Z6.js": "131dffd5124f5565bc16ccd60f429b48d9c48450",
     "/study-hub-demo/chunk-P3KKF4CP.js": "248584e750903bb62bd930336485932b4797c4b1",
+    "/study-hub-demo/chunk-P6QW43XN.js": "d92ce790343ae95b5961b69d65d6e40ac923ccab",
     "/study-hub-demo/chunk-PCSXIUZ6.js": "d8e67d01cb4d7b437b047a87c66ed2ec29ba7bc0",
     "/study-hub-demo/chunk-Q4IWCYSJ.js": "2a1d0a89ea6f4cff5a28bcf7a3a642394732b2c3",
     "/study-hub-demo/chunk-QR2IORAL.js": "f501e23839b7e079b1e01feef9392faa2b1fe434",
@@ -1071,8 +1071,8 @@
     "/study-hub-demo/images/videos/g3-fractions-number-line.webp": "c7248bfdf3065a7bef2b54e102392e1b6fec1168",
     "/study-hub-demo/images/videos/g4-main-idea.webp": "7cd1daaef0512da58e106f7130fd325cb80e70fe",
     "/study-hub-demo/images/videos/g6-ratios.webp": "01a8598ceee8093f6e9ee02d0aade8c5431d5fe3",
-    "/study-hub-demo/index.html": "05723d5a28978f19d9d3d355ac35043ee1d847b5",
-    "/study-hub-demo/main-YODPFA2U.js": "a241f74b7574ac89a0cad3795b143e6bcd95cda7",
+    "/study-hub-demo/index.html": "28c420e2d6510ac3d2a20aa6825f5258f9cdad6e",
+    "/study-hub-demo/main-FGAPZAZK.js": "b74ed68d28f9455f94835098432426282858e35c",
     "/study-hub-demo/manifest.webmanifest": "14dfb8670b56263101babfdc45b1a1f6810c26b4",
     "/study-hub-demo/media/inter-latin-400-normal-55WT6UWF.woff2": "68f645c6b6ff12e25c54b13d4ed119e631dcbb26",
     "/study-hub-demo/media/inter-latin-400-normal-FR5HOXA4.woff": "49bbcbc0ac6cb1385d93b7843ba01a7ead440c80",
