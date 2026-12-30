@@ -1,1 +1,0 @@
-import{F as s,a as n,p as r,x as o}from"./chunk-WSVXPFCL.js";function w(t){t||(t=o(s));let i=new n(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(r(i))}export{w as a};
